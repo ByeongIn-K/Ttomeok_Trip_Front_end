@@ -1,0 +1,8 @@
+{
+  "name": "떠먹트립 (Tteomeok Trip)",
+  "description": "당신만을 위한 고품격 여행 큐레이션 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
